@@ -1,5 +1,5 @@
 # =========================================================
-# Edge Voice Hub — Dependencias Iniciais (Fase 1)
+# Edge Voice Hub - Dependencias Iniciais (Fase 1)
 # Backend deterministico (FastAPI/Pydantic), HTTP e testes
 # =========================================================
 fastapi
@@ -10,7 +10,7 @@ httpx
 requests
 
 # =========================================================
-# Dependencias Futuras — Fase 2 (Audio Offline, STT, LLM, TTS)
+# Dependencias Futuras - Fase 2 (Audio Offline, STT, LLM, TTS)
 # Descomente apenas quando iniciar a pipeline de voz/IA local.
 # =========================================================
 # sounddevice
