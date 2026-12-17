@@ -1,0 +1,21 @@
+# =========================================================
+# Edge Voice Hub — Dependencias Iniciais (Fase 1)
+# Backend deterministico (FastAPI/Pydantic), HTTP e testes
+# =========================================================
+fastapi
+uvicorn[standard]
+pydantic
+pytest
+httpx
+requests
+
+# =========================================================
+# Dependencias Futuras — Fase 2 (Audio Offline, STT, LLM, TTS)
+# Descomente apenas quando iniciar a pipeline de voz/IA local.
+# =========================================================
+# sounddevice
+# scipy
+# numpy
+# faster-whisper
+# ollama
+# piper-tts
